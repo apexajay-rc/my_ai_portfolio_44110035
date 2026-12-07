@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Used Car Price Insight Assistant (AI-27)
 
 A Streamlit application that helps a buyer assess a used car's asking price against comparable records in a supplied dataset. Pandas selects comparable cars and calculates the median; a deterministic Python rule assigns the verdict; Groq generates an explanation, a fuel/age-oriented pre-purchase checklist, and three negotiation points.
@@ -214,3 +215,6 @@ Add your deployed Streamlit Community Cloud URL here after deployment:
 - [x] Automated pricing tests are included.
 - [ ] Run and record the manual UI/API tests in `test-log.md`.
 - [ ] Add your GitHub repository URL and deployed Streamlit URL.
+=======
+# my_ai_portfolio_44110003
+>>>>>>> 61d36533c7a237b4eea8587878393d3fe9a58b00
