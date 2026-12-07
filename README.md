@@ -1,6 +1,3 @@
-https://myaiportfolio44110035-aahwujsmuci9czocstat4m.streamlit.app/
-# 7-12-2026 PROJECT AI-27 DOCUMENTATION
-
 # Used Car Price Insight Assistant
 
 ## 1. Title
