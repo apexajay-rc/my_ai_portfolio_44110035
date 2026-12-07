@@ -1,0 +1,20 @@
+USED CAR PRICE INSIGHT ASSISTANT — START HERE
+
+1. Extract the ZIP file.
+2. Open the extracted `used-car-price-insight-project` folder in GitHub Codespaces or VS Code.
+3. Install dependencies:
+      python -m pip install -r requirements.txt
+4. Run automated core tests:
+      python -m unittest discover -s tests -v
+5. Start the web app:
+      streamlit run app.py
+6. The bundled CSV loads by default. You may also upload another CSV.
+7. To enable AI insights, add your own Groq key to `.streamlit/secrets.toml` (copy the example file) or `.env`.
+8. Read README.md for Codespaces, API configuration, deployment and submission instructions.
+
+IMPORTANT:
+- The original 100 JSON records are preserved.
+- 50 extra synthetic records were added to create the 150-row assignment CSV.
+- All 150 records are synthetic; do not present them as real used-car market listings.
+- Never commit `.streamlit/secrets.toml` or `.env` to GitHub.
+- The automated pricing tests passed in the build environment. Manual Groq API testing requires your own key.
