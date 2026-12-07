@@ -269,7 +269,9 @@ The following is an illustrative example demonstrating the expected application 
 
 ### A. Sample Vehicle Input
 
-![image.png](image.png)
+<img width="1249" height="677" alt="image 2" src="https://github.com/user-attachments/assets/536083d5-aeba-497e-abd4-dde81f19fd93" />
+<img width="1258" height="383" alt="image 1" src="https://github.com/user-attachments/assets/19e1e653-9b80-493a-941d-49d70d2c49cc" />
+
 
 | Attribute | Value |
 | --- | --- |
@@ -292,7 +294,7 @@ The following is an illustrative example demonstrating the expected application 
 | CAR046 | 2021 | 28,000 | ₹6.10 lakh |
 | CAR047 | 2020 | 40,000 | ₹6.20 lakh |
 
-![image.png](image%201.png)
+<img width="1249" height="677" alt="image 2" src="https://github.com/user-attachments/assets/43fe7143-64d5-45c4-99dd-f860674af09b" />
 
 ### C. Pricing Calculation
 
@@ -312,7 +314,8 @@ D = 8.33%
 
 Since the deviation falls within the ±10% threshold, the application classifies the asking price as **FAIR**.
 
-![image.png](image%202.png)
+<img width="1199" height="555" alt="image 3" src="https://github.com/user-attachments/assets/fef27d9d-da5f-43d0-adda-bba89eb0c091" />
+
 
 ### D. Expected Pricing Output
 
@@ -347,7 +350,8 @@ The asking price of ₹6.50 lakh is approximately 8.33% higher than the median a
 
 The AI-generated suggestions are recommendations for buyer verification, not claims about the actual condition of the selected vehicle.
 
-![image.png](image%203.png)
+<img width="1600" height="858" alt="image" src="https://github.com/user-attachments/assets/b3e65500-34f6-4473-8460-dd99177b6f72" />
+
 
 ---
 
